@@ -1,0 +1,23 @@
+{
+  "description": "18_espacios_no_separables",
+  "raw": {
+    "id": 18,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k18",
+    "received_at": 1795538700500,
+    "title": "Compra con TDD",
+    "text": "Compra con TDD en MP*TIENDA XYZ  $1,000.50 24 noviembre 10:43 h",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795538700000
+  },
+  "expected": {
+    "parserId": "bbva.compra_tdd",
+    "candidate": {
+      "amountCents": 100050,
+      "merchantNorm": "TIENDA XYZ",
+      "occurredAt": 1795538580000
+    }
+  }
+}

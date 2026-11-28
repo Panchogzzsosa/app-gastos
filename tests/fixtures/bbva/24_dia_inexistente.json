@@ -1,0 +1,23 @@
+{
+  "description": "24_dia_inexistente",
+  "raw": {
+    "id": 24,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k24",
+    "received_at": 1795538700500,
+    "title": "Compra con TDD",
+    "text": "Compra con TDD en TIENDA $10.00 31 febrero 10:43h",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795538700000
+  },
+  "expected": {
+    "parserId": "bbva.fallback",
+    "candidate": {
+      "kind": "DESCONOCIDO",
+      "amountCents": 1000,
+      "confidence": 0.05
+    }
+  }
+}

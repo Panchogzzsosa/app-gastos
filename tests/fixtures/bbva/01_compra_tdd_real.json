@@ -1,0 +1,36 @@
+{
+  "description": "01_compra_tdd_real",
+  "raw": {
+    "id": 1,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k1",
+    "received_at": 1795538700500,
+    "title": "Compra con TDD",
+    "text": "Compra con TDD en EBANX 1*SHEIN1 $184.71 24 noviembre 10:43h",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795538700000
+  },
+  "expected": {
+    "parserId": "bbva.compra_tdd",
+    "candidate": {
+      "kind": "CARGO_TARJETA",
+      "direction": "out",
+      "amountCents": 18471,
+      "currency": "MXN",
+      "merchantRaw": "EBANX 1*SHEIN1",
+      "merchantNorm": "SHEIN",
+      "accountLast4": null,
+      "accountHintRaw": null,
+      "occurredAt": 1795538580000,
+      "dateConfidence": "high",
+      "capturedAt": 1795538700000,
+      "parserVersion": 1,
+      "confidence": 0.85,
+      "fieldsMissing": [
+        "accountLast4"
+      ]
+    }
+  }
+}

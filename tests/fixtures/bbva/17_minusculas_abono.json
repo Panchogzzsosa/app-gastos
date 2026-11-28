@@ -1,0 +1,23 @@
+{
+  "description": "17_minusculas_abono",
+  "raw": {
+    "id": 17,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k17",
+    "received_at": 1795620600500,
+    "title": "bbva",
+    "text": "abono a tu cuenta *1428 de $1.00",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795620600000
+  },
+  "expected": {
+    "parserId": "bbva.abono",
+    "candidate": {
+      "amountCents": 100,
+      "accountLast4": "1428",
+      "accountHintRaw": "1428"
+    }
+  }
+}

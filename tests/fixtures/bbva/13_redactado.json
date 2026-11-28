@@ -1,0 +1,19 @@
+{
+  "description": "13_redactado",
+  "raw": {
+    "id": 13,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k13",
+    "received_at": 1795538700500,
+    "title": "Compra con TDD",
+    "text": "Contenido de notificación sensible oculto",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 1,
+    "post_time": 1795538700000
+  },
+  "expected": {
+    "candidate": null,
+    "reason": "redacted"
+  }
+}

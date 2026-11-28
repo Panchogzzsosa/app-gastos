@@ -1,0 +1,23 @@
+{
+  "description": "06_miles_mes_abreviado",
+  "raw": {
+    "id": 6,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k6",
+    "received_at": 1793909160500,
+    "title": "Compra con TDD",
+    "text": "Compra con TDD en LIVERPOOL $12,345.67 5 nov 14:05h",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1793909160000
+  },
+  "expected": {
+    "parserId": "bbva.compra_tdd",
+    "candidate": {
+      "amountCents": 1234567,
+      "merchantNorm": "LIVERPOOL",
+      "occurredAt": 1793909100000
+    }
+  }
+}

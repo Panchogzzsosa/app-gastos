@@ -1,0 +1,7 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Tres barras ascendentes (zona segura central de 66dp). -->
+    <path android:fillColor="#CBB98F" android:pathData="M32,64H42V74H32Z"/>
+    <path android:fillColor="#CBB98F" android:pathData="M49,52H59V74H49Z"/>
+    <path android:fillColor="#ECE8E0" android:pathData="M66,36H76V74H66Z"/>
+</vector>

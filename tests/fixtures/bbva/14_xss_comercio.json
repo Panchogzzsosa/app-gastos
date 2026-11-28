@@ -1,0 +1,23 @@
+{
+  "description": "14_xss_comercio",
+  "raw": {
+    "id": 14,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k14",
+    "received_at": 1795538700500,
+    "title": "Compra con TDD",
+    "text": "Compra con TDD en <img src=x onerror=alert(1)> $10.00 24 noviembre 10:43h",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795538700000
+  },
+  "expected": {
+    "parserId": "bbva.compra_tdd",
+    "candidate": {
+      "amountCents": 1000,
+      "merchantRaw": "<img src=x onerror=alert(1)>",
+      "merchantNorm": "<IMG SRC=X ONERROR=ALERT(1)>"
+    }
+  }
+}

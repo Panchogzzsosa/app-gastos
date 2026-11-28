@@ -1,0 +1,34 @@
+{
+  "description": "02_cargo_cuenta_real",
+  "raw": {
+    "id": 2,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k2",
+    "received_at": 1795477380500,
+    "title": "Aviso de cargo en tu cuenta",
+    "text": "Tienes un cargo a tu cuenta *1428 de $1,500.00. Esta información te ayuda a mantener el control de tu cuenta. Abre para más detalles. 23 de noviembre de 2026, 17:42 h",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795477380000
+  },
+  "expected": {
+    "parserId": "bbva.cargo_cuenta",
+    "candidate": {
+      "kind": "CARGO_CUENTA",
+      "direction": "out",
+      "amountCents": 150000,
+      "merchantRaw": null,
+      "merchantNorm": null,
+      "accountLast4": "1428",
+      "accountHintRaw": "1428",
+      "occurredAt": 1795477320000,
+      "dateConfidence": "high",
+      "capturedAt": 1795477380000,
+      "confidence": 0.75,
+      "fieldsMissing": [
+        "merchant"
+      ]
+    }
+  }
+}

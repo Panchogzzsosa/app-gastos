@@ -1,0 +1,27 @@
+{
+  "description": "10_desconocido_fallback_spei",
+  "raw": {
+    "id": 10,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k10",
+    "received_at": 1795538700500,
+    "title": "BBVA",
+    "text": "Realizaste una transferencia SPEI a JUAN PEREZ por $350.00",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795538700000
+  },
+  "expected": {
+    "parserId": "bbva.fallback",
+    "candidate": {
+      "kind": "TRANSFER_OUT",
+      "direction": "out",
+      "amountCents": 35000,
+      "merchantRaw": null,
+      "occurredAt": 1795538700000,
+      "dateConfidence": "medium",
+      "confidence": 0.25
+    }
+  }
+}

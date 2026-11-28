@@ -1,0 +1,19 @@
+{
+  "description": "09_desconocido_sin_monto",
+  "raw": {
+    "id": 9,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k9",
+    "received_at": 1795538700500,
+    "title": "BBVA",
+    "text": "Tu estado de cuenta de noviembre ya está disponible",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795538700000
+  },
+  "expected": {
+    "candidate": null,
+    "reason": "unparsed"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "description": "21_big_text_mas_completo",
+  "raw": {
+    "id": 21,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k21",
+    "received_at": 1795538700500,
+    "title": "Compra con TDD",
+    "text": "Compra con TDD en…",
+    "big_text": "Compra con TDD en AMAZON MX*ABC12 $299.00 24 noviembre 10:43h",
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795538700000
+  },
+  "expected": {
+    "parserId": "bbva.compra_tdd",
+    "candidate": {
+      "amountCents": 29900,
+      "merchantNorm": "AMAZON MX*ABC"
+    }
+  }
+}

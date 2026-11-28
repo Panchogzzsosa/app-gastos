@@ -1,0 +1,33 @@
+{
+  "description": "03_abono_real",
+  "raw": {
+    "id": 3,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k3",
+    "received_at": 1795620600500,
+    "title": "BBVA",
+    "text": "Abono a tu cuenta *51428 de $500.00",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795620600000
+  },
+  "expected": {
+    "parserId": "bbva.abono",
+    "candidate": {
+      "kind": "ABONO",
+      "direction": "in",
+      "amountCents": 50000,
+      "accountLast4": "1428",
+      "accountHintRaw": "51428",
+      "occurredAt": 1795620600000,
+      "dateConfidence": "medium",
+      "capturedAt": 1795620600000,
+      "confidence": 0.55,
+      "fieldsMissing": [
+        "merchant",
+        "occurredAt"
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "description": "19_otp_sensible",
+  "raw": {
+    "id": 19,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k19",
+    "received_at": 1795538700500,
+    "title": "BBVA",
+    "text": "Tu código de verificación es 483920. No lo compartas con nadie.",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795538700000
+  },
+  "expected": {
+    "candidate": null,
+    "reason": "sensitive"
+  }
+}

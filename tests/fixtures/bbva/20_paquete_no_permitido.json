@@ -1,0 +1,19 @@
+{
+  "description": "20_paquete_no_permitido",
+  "raw": {
+    "id": 20,
+    "package": "com.example.otro",
+    "sbn_key": "k20",
+    "received_at": 1795538700500,
+    "title": "Compra con TDD",
+    "text": "Compra con TDD en TIENDA $10.00 24 noviembre 10:43h",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795538700000
+  },
+  "expected": {
+    "candidate": null,
+    "reason": "package_not_allowed"
+  }
+}

@@ -1,0 +1,81 @@
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+body{
+  margin:0;min-height:100dvh;background:var(--bg);color:var(--text);
+  font:400 var(--t-body)/1.5 var(--f-ui);
+  font-variant-numeric:var(--num);
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  overflow-wrap:anywhere;
+}
+/* Única luz: resplandor radial estático detrás del hero (sin animar, sin blur) */
+body::before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+  background:radial-gradient(60% 38% at 50% 12%, var(--glow), transparent 70%);
+}
+h1,h2,h3,h4,p,ul,ol,figure,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-weight:500;line-height:1.15}
+.t-title{font:500 var(--t-title)/1.15 var(--f-display)}
+.t-label{font:600 var(--t-micro)/1.2 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--text-3)}
+.t-small{font-size:var(--t-small);color:var(--text-2)}
+.num{font-variant-numeric:var(--num)}
+button,input,select,textarea{font:inherit;color:inherit;margin:0}
+button{background:none;border:0;padding:0;cursor:pointer;text-align:inherit;touch-action:manipulation}
+button:disabled{opacity:.4;cursor:default}
+a{color:inherit;text-decoration:none}
+svg{flex:none}
+[hidden]{display:none!important}
+
+/* Foco visible */
+:focus{outline:none}
+:focus-visible{outline:2px solid var(--marca);outline-offset:3px;border-radius:var(--r-sm)}
+[tabindex="-1"]:focus{outline:none}
+
+/* Feedback de toque */
+.pressable{transition:transform var(--d-fast) var(--ease-out),opacity var(--d-fast) var(--ease-out)}
+.pressable:active{transform:scale(.97);opacity:.8}
+
+/* Solo lectores de pantalla */
+.sr-only{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+
+/* Layout de pantalla: una columna, nav flotante, safe areas */
+.app-shell{
+  max-width:480px;margin:0 auto;
+  padding:max(var(--sa-t),12px) calc(var(--gutter) + var(--sa-r)) calc(var(--nav-h) + 40px + var(--sa-b)) calc(var(--gutter) + var(--sa-l));
+}
+.view{position:relative;min-height:60dvh}
+.view:focus{outline:none}
+.view > :first-child{margin-top:0}
+.stack{display:flex;flex-direction:column}
+.section{margin-top:var(--s6)}
+.section-h{
+  display:flex;justify-content:space-between;align-items:baseline;gap:var(--s3);
+  padding-bottom:var(--s2);border-bottom:1px solid var(--line);
+}
+.section-h .t-label{margin:0}
+.section-h .sub{font-size:var(--t-small);color:var(--text-3);font-variant-numeric:var(--num)}
+
+/* Utilidad de superficie: vidrio ahumado (solo nav, sheets, cabecera pegajosa) */
+.glass{
+  background:var(--glass);
+  border:1px solid var(--line);
+  border-top-color:var(--glass-hi);
+}
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)){
+  .glass{
+    -webkit-backdrop-filter:blur(var(--blur)) saturate(1.2);
+    backdrop-filter:blur(var(--blur)) saturate(1.2);
+  }
+  .glass--sheet{
+    -webkit-backdrop-filter:blur(var(--blur-sheet)) saturate(1.2);
+    backdrop-filter:blur(var(--blur-sheet)) saturate(1.2);
+  }
+}
+/* Fallback opaco: ajuste "Efectos reducidos", ahorro de energía o fps bajos */
+.no-glass .glass{background:var(--surface);-webkit-backdrop-filter:none;backdrop-filter:none}
+@media (prefers-reduced-transparency: reduce){
+  .glass{background:var(--surface);-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+
+/* Cabecera pegajosa (una de las 3 superficies de vidrio permitidas) */
+.sticky-head{position:sticky;top:0;z-index:5;padding-top:max(var(--sa-t),8px);padding-bottom:var(--s2);margin-inline:calc(var(--gutter) * -1);padding-inline:var(--gutter)}

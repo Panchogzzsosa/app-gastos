@@ -1,0 +1,24 @@
+{
+  "description": "04_dic_a_ene_aviso_tardio",
+  "raw": {
+    "id": 4,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k4",
+    "received_at": 1798870200500,
+    "title": "Compra con TDD",
+    "text": "Compra con TDD en OXXO LA ESQUINA2 $45.50 31 diciembre 23:58h",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1798870200000
+  },
+  "expected": {
+    "parserId": "bbva.compra_tdd",
+    "candidate": {
+      "amountCents": 4550,
+      "merchantNorm": "OXXO LA ESQUINA",
+      "occurredAt": 1798783080000,
+      "dateConfidence": "high"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "description": "12_fallback_retiro_atm",
+  "raw": {
+    "id": 12,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k12",
+    "received_at": 1795538700500,
+    "title": "BBVA",
+    "text": "Retiro en cajero por $1,000.00 con tu tarjeta *1428",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795538700000
+  },
+  "expected": {
+    "parserId": "bbva.fallback",
+    "candidate": {
+      "kind": "RETIRO_ATM",
+      "direction": "out",
+      "amountCents": 100000,
+      "accountLast4": "1428"
+    }
+  }
+}

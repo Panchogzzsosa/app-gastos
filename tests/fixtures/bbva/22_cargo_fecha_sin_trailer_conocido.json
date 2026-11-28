@@ -1,0 +1,22 @@
+{
+  "description": "22_cargo_fecha_sin_trailer_conocido",
+  "raw": {
+    "id": 22,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k22",
+    "received_at": 1795477380500,
+    "title": "Aviso de cargo en tu cuenta",
+    "text": "Tienes un cargo a tu cuenta *1428 de $75.25. 23 de noviembre de 2026, 17:42 h",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795477380000
+  },
+  "expected": {
+    "parserId": "bbva.cargo_cuenta",
+    "candidate": {
+      "amountCents": 7525,
+      "occurredAt": 1795477320000
+    }
+  }
+}

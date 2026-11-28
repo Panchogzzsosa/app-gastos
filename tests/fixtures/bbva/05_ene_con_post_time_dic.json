@@ -1,0 +1,23 @@
+{
+  "description": "05_ene_con_post_time_dic",
+  "raw": {
+    "id": 5,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k5",
+    "received_at": 1798783140500,
+    "title": "Compra con TDD",
+    "text": "Compra con TDD en UBER TRIP $89.00 1 enero 00:01h",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1798783140000
+  },
+  "expected": {
+    "parserId": "bbva.compra_tdd",
+    "candidate": {
+      "amountCents": 8900,
+      "merchantNorm": "UBER TRIP",
+      "occurredAt": 1798783260000
+    }
+  }
+}

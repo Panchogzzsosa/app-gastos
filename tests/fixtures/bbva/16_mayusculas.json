@@ -1,0 +1,23 @@
+{
+  "description": "16_mayusculas",
+  "raw": {
+    "id": 16,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k16",
+    "received_at": 1795538700500,
+    "title": "COMPRA CON TDD",
+    "text": "COMPRA CON TDD EN STARBUCKS $85.00 24 NOVIEMBRE 08:15H",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795538700000
+  },
+  "expected": {
+    "parserId": "bbva.compra_tdd",
+    "candidate": {
+      "amountCents": 8500,
+      "merchantNorm": "STARBUCKS",
+      "occurredAt": 1795529700000
+    }
+  }
+}

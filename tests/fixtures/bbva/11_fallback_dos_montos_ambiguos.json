@@ -1,0 +1,19 @@
+{
+  "description": "11_fallback_dos_montos_ambiguos",
+  "raw": {
+    "id": 11,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k11",
+    "received_at": 1795538700500,
+    "title": "BBVA",
+    "text": "Cargo de $100.00; tu saldo es $5,000.00",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795538700000
+  },
+  "expected": {
+    "candidate": null,
+    "reason": "unparsed"
+  }
+}

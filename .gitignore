@@ -1,0 +1,8 @@
+.superpowers/
+*.apk
+*.jks
+*.keystore
+*.pass
+.DS_Store
+node_modules/
+build/

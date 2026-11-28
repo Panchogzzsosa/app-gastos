@@ -1,0 +1,22 @@
+{
+  "description": "08_monto_sin_centavos_cargo",
+  "raw": {
+    "id": 8,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k8",
+    "received_at": 1795477380500,
+    "title": "Aviso de cargo en tu cuenta",
+    "text": "Tienes un cargo a tu cuenta *1428 de $2,000. Esta información te ayuda a mantener el control de tu cuenta. Abre para más detalles. 23 de noviembre de 2026, 17:42 h",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1795477380000
+  },
+  "expected": {
+    "parserId": "bbva.cargo_cuenta",
+    "candidate": {
+      "amountCents": 200000,
+      "accountLast4": "1428"
+    }
+  }
+}

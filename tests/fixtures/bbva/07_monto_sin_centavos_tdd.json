@@ -1,0 +1,22 @@
+{
+  "description": "07_monto_sin_centavos_tdd",
+  "raw": {
+    "id": 7,
+    "package": "com.bancomer.mbanking",
+    "sbn_key": "k7",
+    "received_at": 1793909160500,
+    "title": "Compra con TDD",
+    "text": "Compra con TDD en CLIP MX*TACOS EL GUERO $1,200 5 noviembre 14:05h",
+    "big_text": null,
+    "sub_text": null,
+    "redacted": 0,
+    "post_time": 1793909160000
+  },
+  "expected": {
+    "parserId": "bbva.compra_tdd",
+    "candidate": {
+      "amountCents": 120000,
+      "merchantNorm": "TACOS EL GUERO"
+    }
+  }
+}

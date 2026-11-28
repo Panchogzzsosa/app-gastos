@@ -1,0 +1,50 @@
+/* Planeación (F4): presupuestos, suscripciones, calendario y tarjetas. Solo tokens; sin valores literales de color. */
+.plan-summary{margin-top:var(--s4);display:flex;flex-direction:column;gap:var(--s1)}
+.plan-big{font:400 2rem/1.1 var(--f-display);font-variant-numeric:var(--num);color:var(--text)}
+.plan-alerts{display:flex;flex-direction:column;gap:var(--s2);margin-top:var(--s4)}
+.plan-list{display:flex;flex-direction:column}
+.plan-note{margin-top:var(--s1)}
+.plan-form{gap:var(--s4)}
+.plan-form .btn--danger{margin-top:var(--s2)}
+.plan-actions{margin-top:var(--s4)}
+.plan-history{margin-top:var(--s2)}
+.tag--alerta{color:var(--alerta)}
+
+/* Un tope: encabezado pulsable + barra + notas, separado por línea */
+.plan-budget{padding:var(--s2) 0 var(--s3);border-bottom:1px solid var(--line)}
+.plan-budget-head{display:flex;align-items:center;gap:var(--s3);width:100%;min-height:var(--target);text-align:left}
+.plan-budget .progress{margin-top:var(--s2)}
+
+/* Sugerencias detectadas */
+.plan-sugg{display:flex;flex-direction:column;gap:var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--line)}
+.plan-sugg .mv-meta{display:block}
+.plan-sugg-actions{display:flex;gap:var(--s2);flex-wrap:wrap}
+
+/* Tarjeta de crédito (fila de lista) */
+.plan-card{display:flex;flex-direction:column;gap:var(--s2);padding:var(--s3) 0;border-bottom:1px solid var(--line);min-height:var(--target)}
+.plan-card-lines{display:flex;flex-direction:column;font-size:var(--t-small);color:var(--text-2);font-variant-numeric:var(--num)}
+.plan-card .progress{margin-top:var(--s1)}
+
+/* Calendario mensual: semana de lunes a domingo; el número de eventos acompaña al color */
+.cal{margin-top:var(--s4)}
+.cal-head,.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.cal-head span{text-align:center;font:600 var(--t-micro)/1 var(--f-ui);letter-spacing:.08em;color:var(--text-3);padding:var(--s2) 0}
+.cal-grid{list-style:none}
+.cal-off-1{grid-column-start:2}.cal-off-2{grid-column-start:3}.cal-off-3{grid-column-start:4}
+.cal-off-4{grid-column-start:5}.cal-off-5{grid-column-start:6}.cal-off-6{grid-column-start:7}
+.cal-day{
+  position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  width:100%;min-height:var(--target);border-radius:var(--r-sm);border:1px solid transparent;
+  font-variant-numeric:var(--num);color:var(--text-2);
+}
+.cal-day:active{opacity:.7}
+.cal-day.has-events{color:var(--text)}
+.cal-day[aria-pressed="true"]{background:var(--glass-hi);border-color:var(--text-2)}
+.cal-day.is-today .cal-n{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;border-radius:var(--r-pill);border:1.5px solid var(--marca);color:var(--marca)}
+.cal-count{
+  display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:16px;padding:0 4px;border-radius:var(--r-pill);
+  font:600 var(--t-micro)/1 var(--f-ui);background:var(--line-strong);color:var(--text);
+}
+.cal-count--out{background:var(--atencion-bg);color:var(--atencion);border:1px solid var(--atencion)}
+.cal-count--in{background:var(--ingreso-bg);color:var(--ingreso);border:1px solid var(--ingreso)}
+.cal-detail{margin-top:var(--s4);min-height:3rem}
